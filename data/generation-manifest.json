@@ -4,14 +4,14 @@
     "recentForm",
     "sourceRetrievedAt"
   ],
-  "generatedAt": "2026-12-26T17:37:03.655Z",
+  "generatedAt": "2026-12-27T17:58:19.341Z",
   "inputs": {
     "coreStats": {
       "asOf": "2026-04-13T04:00:00.000Z",
       "path": "data/normalized-core-stats.json",
       "present": true,
       "season": "2025-26",
-      "sha256": "23a0bec871719b66116695d2fae7b805c384d4ef5b0d10fb6106060f2bc68e40",
+      "sha256": "9e87683a1b506588f9fe2806ad94934ed8e64d0e0b898465a43f3ca80568ac61",
       "sourceName": "fixture-core-stats:mock-nba-standings"
     },
     "editorialSnapshot": {
@@ -23,7 +23,7 @@
       "exportVersion": null,
       "path": "data/yunoball-enrichment.json",
       "present": true,
-      "sha256": "554c1ec31131504e4e70e99bf469cd8a5412ee91d468c4eccf5a0df71683da10",
+      "sha256": "a0373941db549369e2ce2b121cddd7671d4e9e309e188a6a82bfff656ed09be6",
       "status": "skipped"
     }
   },
